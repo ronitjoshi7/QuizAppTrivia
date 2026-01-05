@@ -1,6 +1,6 @@
-# flutter_practice
+# QuizAppTrivia
 
-A new Flutter project.
+QuizApp using Flutter and Integrated a Trivia API for easier supply of questions.
 
 ## Getting Started
 
